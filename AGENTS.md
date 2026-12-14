@@ -1,6 +1,6 @@
 ## This repository
 
-`keri-priv-analysis-suite` measures what a KERI/ACDC deployment lets each adversary correlate about a citizen: an attack catalogue that reads only exported compartment contents, a scorer that reports identifying bits, precision and completeness per party, a synthetic generator that scores designs before they are built, and adapters that connect real stacks. It is incubating at Bakobo and is intended to be offered to the KERI Foundation.
+`keri-priv-analysis-suite` measures what a KERI/ACDC deployment lets each adversary correlate about a citizen: an attack catalogue that reads only exported compartment contents, a scorer that reports identifying bits, precision and completeness per party, a synthetic generator that scores designs before they are built, and adapters that connect real stacks. It belongs to the KERI Foundation.
 
 Rules specific to this repo, on top of the standards below:
 
@@ -10,7 +10,7 @@ Rules specific to this repo, on top of the standards below:
 - **Claims and thresholds are written before a scored run.** A failed claim is a finding; never move a threshold to make a result pass.
 - **Every adapter's dependency closure is public.** An adapter that needs a credential to build does not belong in this tree.
 - **This repository is public.** Review-panel output never lands in this tree; it goes to the private `bakobo/reviews` repo. Nothing from private correspondence or private plans is quoted, vendored or summarized here.
-- **Bakobo methodology is incubation-only.** `this.i`, the `tick` ledger and the Bakobo standards block below will be removed when the suite is contributed to the KERI Foundation. Everything a future maintainer needs must therefore also be stated in plain prose under `docs/`; `this.i` may record why, but it must never be the only place a rule lives.
+- **Prose under `docs/` stands on its own.** The suite now belongs to the KERI Foundation, and it keeps `this.i` and the `tick` ledger. Not every maintainer will use them, so everything a future maintainer needs must also be stated in plain prose under `docs/`; `this.i` may record why, but it must never be the only place a rule lives.
 
 <!-- >>> bakobo standards >>> (managed by dev/sync-tier1) -->
 

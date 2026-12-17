@@ -1,6 +1,9 @@
 # keri-priv-analysis-suite
 
 [![CI](https://github.com/keri-foundation/keri-priv-analysis-suite/actions/workflows/ci.yml/badge.svg)](https://github.com/keri-foundation/keri-priv-analysis-suite/actions/workflows/ci.yml)
+[![CodeQL](https://github.com/keri-foundation/keri-priv-analysis-suite/actions/workflows/codeql.yml/badge.svg)](https://github.com/keri-foundation/keri-priv-analysis-suite/actions/workflows/codeql.yml)
+[![Pages](https://github.com/keri-foundation/keri-priv-analysis-suite/actions/workflows/pages.yml/badge.svg)](https://github.com/keri-foundation/keri-priv-analysis-suite/actions/workflows/pages.yml)
+[![Adapters](https://github.com/keri-foundation/keri-priv-analysis-suite/actions/workflows/adapters.yml/badge.svg)](https://github.com/keri-foundation/keri-priv-analysis-suite/actions/workflows/adapters.yml)
 
 Measures what a KERI/ACDC deployment lets each adversary correlate about a citizen, on any implementation. A deployment that issues bulk credential copies relies on mitigations such as one registry per credential and a fresh holder AID per copy to resist registry, timestamp, batch, AID and network-observation correlation. The suite tests those mitigations: for each party (colluding verifiers, a hacker or insider who obtains State data, a government office that compels disclosure, a network observer) it reports what that party can correlate, how many identifying bits the correlation yields per citizen, how certain it is and how complete. It never claims that something cannot be linked.
 

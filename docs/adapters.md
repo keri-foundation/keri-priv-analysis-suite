@@ -24,7 +24,7 @@ Then `uv run kpa run <scenario> --out <dir>` inside the adapter's project runs t
 
 ## Pins
 
-Each adapter commits `adapters/<name>/manifest.toml`, listing every component of the stack it drives with its repository and full commit SHA, and pins the same commits in its `uv.lock`. `provenance()` reports the manifest's SHA-256. Changing a pin is a commit. The scheduled job installs with `uv sync --locked`, so a stale lock file fails rather than measuring something else.
+Each adapter commits `adapters/<name>/manifest.toml`, listing every component of the stack it drives with its repository and full commit SHA, and pins the same commits in its `uv.lock`. `provenance()` reports the manifest's SHA-256. Changing a pin is a commit. The scheduled job installs with `uv sync --locked`, so a stale lock file fails rather than measuring something else. An adapter installs the suite as an editable path dependency, so its lock also records the suite's own dependency groups, and a bump to the suite can leave it stale. CI therefore checks on every pull request that each adapter's lock is current (`uv lock --check --project adapters/<name>`); when it fails, run `uv lock --project adapters/<name>` on the same branch.
 
 ## Compartments
 

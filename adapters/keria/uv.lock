@@ -415,13 +415,13 @@ requires-dist = [
 
 [package.metadata.requires-dev]
 dev = [
-    { name = "markdown", specifier = "==3.11.3" },
-    { name = "pymdown-extensions", specifier = "==13.1" },
+    { name = "markdown", specifier = "==3.11.4" },
+    { name = "pymdown-extensions", specifier = "==14.0" },
     { name = "pytest", specifier = ">=8" },
     { name = "pytest-cov", specifier = ">=5" },
     { name = "ruff", specifier = ">=0.6" },
 ]
-site = [{ name = "zensical", specifier = "==0.1.1" }]
+site = [{ name = "zensical", specifier = "==0.1.6" }]
 
 [[package]]
 name = "kpa-adapter-keria"

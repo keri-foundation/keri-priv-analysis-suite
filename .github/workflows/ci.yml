@@ -32,6 +32,13 @@ jobs:
       # --locked fails when uv.lock does not match pyproject.toml, rather than testing a stale environment.
       - name: Sync dependencies
         run: uv sync --locked
+      # The adapter's lock records the suite's dependency groups, so a bump here can leave it
+      # stale; checking it on the pull request keeps the weekly Adapters run from finding out.
+      # The fix is `uv lock --project adapters/keria` on the same branch.
+      - name: Check the adapter locks are current
+        run: |
+          uv lock --check --project adapters/keria
+          uv lock --check --project adapters/keria/stack
       - name: Lint
         run: uv run ruff check src tests tools
       - name: Run tests (100% branch coverage gate)
